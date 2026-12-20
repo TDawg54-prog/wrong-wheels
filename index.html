@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#10192a" />
+    <link rel="icon" href="data:," />
+    <title>Wrong Wheels · If it rolls, it races.</title>
+    <meta name="description" content="Race 15 unlikely vehicles on nine tracks. Drift, discover shortcuts and compete for local time-trial medals." />
+    <meta property="og:title" content="Wrong Wheels" />
+    <meta property="og:image" content="./tracks/0.jpg" />
+    <meta property="og:description" content="If it rolls, it races. A 3D arcade racer with 15 vehicles and nine circuits." />
+    <script id="local-launch">
+      if (location.protocol === 'file:') {
+        const folder = /\/dist\/index\.html$/i.test(location.pathname) ? '../' : './'
+        location.replace(folder + 'WRONG_WHEELS.html' + location.search)
+      }
+    </script>
+    <script type="module" crossorigin src="./assets/index-CcONzf4t.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CEt9sLdm.css">
+  <meta name="build" content="72c6adab6a12566c663d5892f1a2ed2d276d2cc7ffa17f9f977e206fda44ccd6"></head>
+  <body style="margin: 0; background: #15253c; color: #fff">
+    <canvas id="scene"></canvas>
+    <main></main>
+  </body>
+</html>
